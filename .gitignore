@@ -1,0 +1,29 @@
+
+# Node
+node_modules/
+dist/
+.env
+
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+*.sqlite3
+venv/
+
+# VS Code
+.vscode/
+
+# Data files
+*.csv
+*.tsv
+raw/
+extractor/skill_alias_map.json
+data/dataset_ESCO.csv
+data/dataset_Job.csv
+data/dataset_Resume.csv
+
+#venv
+.venv/
+venv/
+ENV/
