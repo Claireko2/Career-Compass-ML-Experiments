@@ -1,29 +1,220 @@
+# ==================================================
+# Career Compass - ML & NLP Experiments
+# ==================================================
 
-# Node
-node_modules/
-dist/
+# --------------------------------------------------
+# 1. Credentials and local configuration
+# --------------------------------------------------
 .env
+.env.*
+!.env.example
+!.env.template
 
-# Python
-*.pyc
-__pycache__/
-*.egg-info/
-*.sqlite3
-venv/
+*.pem
+*.key
+*.pfx
+*.p12
 
-# VS Code
-.vscode/
+credentials.json
+secrets.json
+service-account*.json
+.streamlit/secrets.toml
+.netrc
+.pypirc
 
-# Data files
-*.csv
-*.tsv
-raw/
-extractor/skill_alias_map.json
-data/dataset_ESCO.csv
-data/dataset_Job.csv
-data/dataset_Resume.csv
-
-#venv
+# --------------------------------------------------
+# 2. Python environments and generated files
+# --------------------------------------------------
 .venv/
 venv/
 ENV/
+env/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --------------------------------------------------
+# 3. Jupyter Notebook
+# --------------------------------------------------
+.ipynb_checkpoints/
+.jupyter/
+.ipython/
+
+Untitled*.ipynb
+
+# Do not ignore all .ipynb files.
+# Research notebooks should remain in Git.
+
+# --------------------------------------------------
+# 4. Hugging Face / Transformers / SBERT
+# --------------------------------------------------
+hf_cache/
+huggingface_cache/
+.cache/
+model_cache/
+transformers_cache/
+sentence_transformers_cache/
+torch_cache/
+
+# --------------------------------------------------
+# 5. Ollama and local LLMs
+# --------------------------------------------------
+.ollama/
+ollama_models/
+*.gguf
+*.ggml
+
+# --------------------------------------------------
+# 6. ML models and generated embeddings
+# --------------------------------------------------
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+
+*.npy
+*.npz
+*.faiss
+*.index
+
+/models/
+/checkpoints/
+/embeddings/
+/matcher_cache/
+
+# --------------------------------------------------
+# 7. Raw datasets and skill libraries
+# --------------------------------------------------
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+
+raw/
+/datasets/raw/
+/datasets/private/
+/data/raw/
+/data/private/
+/data/private_uploads/
+/data/uploads/
+
+/extractor/skill_alias_map.json
+/data/dataset_ESCO.csv
+/data/dataset_Job.csv
+/data/dataset_Resume.csv
+
+# --------------------------------------------------
+# 8. Private resumes and job postings
+# --------------------------------------------------
+/resumes/
+/private_resumes/
+/job_postings/
+/uploads/
+/documents/private/
+
+# --------------------------------------------------
+# 9. Experiment outputs
+# --------------------------------------------------
+/results/
+/outputs/
+/exports/
+/evaluation/results/
+/experiment_results/
+
+wandb/
+mlruns/
+mlartifacts/
+lightning_logs/
+tensorboard_logs/
+
+# --------------------------------------------------
+# 10. Local databases and backups
+# --------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.backup
+*.dump
+*.bak
+*.sql.gz
+
+/backups/
+
+# --------------------------------------------------
+# 11. Temporary files
+# --------------------------------------------------
+*.log
+*.tmp
+~$*
+
+# --------------------------------------------------
+# 12. IDE and operating system
+# --------------------------------------------------
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --------------------------------------------------
+# 13. Optional frontend dependencies
+# --------------------------------------------------
+node_modules/
+dist/
+build/
+
+# --------------------------------------------------
+# 14. Approved public research reports
+# --------------------------------------------------
+!/reports/**/*.csv
+!/reports/**/*.xlsx
+
+# Hugging Face / NLP model caches
+hf_cache/
+huggingface_cache/
+model_cache/
+transformers_cache/
+sentence_transformers_cache/
+torch_cache/
+.cache/
+
+# Hugging Face local configuration
+.agent_harnesses.json
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated model files
+*.safetensors
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.npy
+*.npz
+*.onnx
+
+# Local security audit
+/audit_notebooks.py
+/security_audit/
+/gitleaks-report.json
+
+# Model caches
+huggingface_cache/
+hf_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
